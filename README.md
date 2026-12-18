@@ -14,6 +14,29 @@
 |---|---|
 | ![검색](docs/search.png) | ![장바구니](docs/cart.png) |
 
+## 구성도
+
+```mermaid
+flowchart TD
+    U["사용자"] --> H["index.html<br>화면, 모달, 슬라이드 패널"]
+    C["css/style.css<br>스타일"] -.-> H
+    H --> P["js/products.js<br>상품 목록, 검색"]
+    H --> A["js/auth.js<br>회원가입, 로그인"]
+    H --> K["js/cart.js<br>장바구니, 찜"]
+    P --> K
+    A --> S[("브라우저 localStorage")]
+    K --> S
+```
+
+### 주문 흐름
+
+```mermaid
+flowchart LR
+    A["상품 검색"] --> B["장바구니 담기"] --> C["주문하기"] --> D{"로그인 상태?"}
+    D -- "아니요" --> E["로그인 창 표시"]
+    D -- "예" --> F["주문 완료 안내<br>장바구니 비움"]
+```
+
 ## 실행
 `index.html`을 브라우저에서 엽니다. VSCode에서는 Live Server의 `Go Live`를 사용합니다.
 
