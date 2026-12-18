@@ -1,6 +1,6 @@
-# QuickMart (빠른마켓) - 쇼핑몰 UI 프로토타입
+# QuickMart - 인터넷 쇼핑몰 UI 프로토타입
 
-쿠팡과 같은 빠른 배송에 중점을 둔 가상 쇼핑몰입니다. 프레임워크 없이 HTML, CSS, JavaScript로 만들었습니다.
+쿠팡과 같은 빠른 배송에 중점을 둔 가상 인터넷 쇼핑몰입니다. 프레임워크 없이 HTML, CSS, JavaScript로 만들었습니다.
 
 ![홈 화면](docs/home.png)
 
